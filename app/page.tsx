@@ -48,17 +48,17 @@ export default function Home() {
             </p>
             
             <p>
-              Over the years, we've grown from a small collection of books to a comprehensive 
+              Over the years, we&apos;ve grown from a small collection of books to a comprehensive 
               library system that serves thousands of members. Our shelves are filled with 
               timeless classics, contemporary bestsellers, academic resources, and hidden gems 
               waiting to be discovered.
             </p>
             
             <p>
-              What makes us special is our commitment to the community. We're more than just 
-              a place to borrow books—we're a hub for learning, exploration, and connection. 
-              Whether you're a student researching for a project, a book lover seeking your 
-              next adventure, or someone looking to expand your horizons, you'll find a home here.
+              What makes us special is our commitment to the community. We&apos;re more than just 
+              a place to borrow books—we&apos;re a hub for learning, exploration, and connection. 
+              Whether you&apos;re a student researching for a project, a book lover seeking your 
+              next adventure, or someone looking to expand your horizons, you&apos;ll find a home here.
             </p>
             
             <p className="text-primary font-semibold">

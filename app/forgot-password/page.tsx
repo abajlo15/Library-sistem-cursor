@@ -55,7 +55,7 @@ export default function ForgotPasswordPage() {
         <p className="text-gray-500 mb-8">
           {success
             ? 'Check your email for a password reset link.'
-            : 'Enter your email address and we\'ll send you a link to reset your password.'}
+            : 'Enter your email address and we&apos;ll send you a link to reset your password.'}
         </p>
 
         {error && (
@@ -69,11 +69,11 @@ export default function ForgotPasswordPage() {
             <div className="p-4 bg-green-50 border border-green-200 text-green-700 rounded-lg text-sm">
               <p className="font-semibold mb-2">Password reset email sent!</p>
               <p>
-                We've sent a password reset link to <strong>{email}</strong>. Please check your
+                We&apos;ve sent a password reset link to <strong>{email}</strong>. Please check your
                 inbox and click the link to reset your password.
               </p>
               <p className="mt-2 text-xs text-green-600">
-                Didn't receive the email? Check your spam folder or try again.
+                Didn&apos;t receive the email? Check your spam folder or try again.
               </p>
             </div>
             <Link

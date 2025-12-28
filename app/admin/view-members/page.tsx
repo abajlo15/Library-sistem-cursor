@@ -18,7 +18,7 @@ export default async function ViewMembersPage() {
           <p className="font-semibold">Error loading members:</p>
           <p>{error}</p>
           <p className="text-xs mt-2 text-red-600">
-            If you see an RLS error, make sure you've run the fix-rls-policies-no-recursion.sql script in Supabase.
+            If you see an RLS error, make sure you&apos;ve run the fix-rls-policies-no-recursion.sql script in Supabase.
           </p>
         </div>
       )}

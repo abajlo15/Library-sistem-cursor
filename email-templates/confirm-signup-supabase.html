@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Your Email</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f3f4f6;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        .email-header {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .email-header h1 {
+            color: #ffffff;
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        .email-body {
+            padding: 40px 30px;
+            color: #374151;
+            line-height: 1.6;
+        }
+        .email-body h2 {
+            color: #111827;
+            font-size: 24px;
+            margin: 0 0 20px 0;
+            font-weight: 600;
+        }
+        .email-body p {
+            margin: 0 0 20px 0;
+            font-size: 16px;
+            color: #6b7280;
+        }
+        .confirm-button {
+            display: inline-block;
+            margin: 30px 0;
+            padding: 14px 32px;
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            color: #ffffff !important;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: all 0.3s ease;
+        }
+        .confirm-button:hover {
+            background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .email-footer {
+            padding: 30px;
+            text-align: center;
+            background-color: #f9fafb;
+            border-top: 1px solid #e5e7eb;
+        }
+        .email-footer p {
+            margin: 0;
+            font-size: 14px;
+            color: #6b7280;
+        }
+        .email-footer a {
+            color: #8b5cf6;
+            text-decoration: none;
+        }
+        .divider {
+            height: 1px;
+            background-color: #e5e7eb;
+            margin: 30px 0;
+        }
+        .alternative-link {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f3f4f6;
+            border-radius: 6px;
+            font-size: 14px;
+            color: #6b7280;
+            word-break: break-all;
+        }
+        .alternative-link strong {
+            color: #374151;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <h1>Welcome to Library System</h1>
+        </div>
+        
+        <div class="email-body">
+            <h2>Confirm Your Email Address</h2>
+            
+            <p>Hello!</p>
+            
+            <p>Thank you for signing up for our Library System. To complete your registration and start using our services, please confirm your email address by clicking the button below.</p>
+            
+            <div style="text-align: center;">
+                <a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email" class="confirm-button">Confirm Email Address</a>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <p style="font-size: 14px; color: #6b7280;">If the button doesn't work, you can copy and paste the following link into your browser:</p>
+            
+            <div class="alternative-link">
+                <strong>Confirmation Link:</strong><br>
+                {{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email
+            </div>
+            
+            <p style="font-size: 14px; color: #6b7280; margin-top: 30px;">
+                This link will expire in 24 hours. If you didn't create an account, you can safely ignore this email.
+            </p>
+        </div>
+        
+        <div class="email-footer">
+            <p>© 2024 Library System. All rights reserved.</p>
+            <p style="margin-top: 10px;">
+                If you have any questions, please contact our support team.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+
